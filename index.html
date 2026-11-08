@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aboubakar Samake | Portfolio</title>
+<meta name="description" content="Aboubakar Samake, Montréal. Business systems, partnerships and web projects in English and French. Co-founder of Nova Street.">
+<link rel="alternate" hreflang="en" href="https://abousmk.github.io/My-Online-Resume/">
+<link rel="alternate" hreflang="fr" href="https://abousmk.github.io/My-Online-Resume/fr/">
+<link rel="canonical" href="https://abousmk.github.io/My-Online-Resume/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aboubakar Samake | Portfolio">
+<meta property="og:description" content="Business systems, partnerships and web projects in English and French. Co-founder of Nova Street.">
+<meta property="og:url" content="https://abousmk.github.io/My-Online-Resume/">
+<meta property="og:image" content="https://abousmk.github.io/My-Online-Resume/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06141C">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/bodoni-moda-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="vendor/step-window.css">
+<link rel="stylesheet" href="usdemo.css">
+<!-- GOATCOUNTER: paste the script line from goatcounter.com here once the account exists -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Aboubakar Samake, home"><img src="media/mark.svg" alt="" width="34" height="34"><span>Aboubakar Samake</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#nova-street">Nova Street</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="services.html">Services</a>
+    </nav>
+    <a class="lang" href="fr/" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+    <a class="btn solid" href="services.html#book">Book a first conversation</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="sheet"><span></span><span></span><b class="sr">Menu</b></button>
+  </div>
+</header>
+<nav class="sheet" id="sheet" aria-label="Mobile" hidden>
+  <a href="#work">Work</a>
+  <a href="#nova-street">Nova Street</a>
+  <a href="#experience">Experience</a>
+  <a href="#about">About</a>
+  <a href="services.html">Services</a>
+  <a href="services.html#book">Book a first conversation</a>
+  <a href="fr/" hreflang="fr" lang="fr">Français</a>
+</nav>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="pop" role="img" aria-label="Illustrated portrait of Aboubakar Samake" tabindex="0">
+          <span class="disc"></span>
+          <span class="cutwrap"><img class="cut" src="media/avatar-cut.png" alt="" width="480" height="480"></span>
+        </div>
+        <h1 aria-label="Aboubakar Samake">
+          <span class="line"><span class="split">Aboubakar</span></span>
+          <span class="line"><span class="split">Samake</span></span>
+        </h1>
+        <p class="lead">I work between the business and the systems it runs on. By day that means SAP, Salesforce and EDI. The rest of the time it means Nova Street, the Montréal street-soccer platform I co-founded.</p>
+        <div class="actions">
+          <a class="btn solid" href="services.html#book">Book a first conversation</a>
+          <a class="btn ghost" href="#work">See the work</a>
+        </div>
+      </div>
+      <div class="globe-box" id="globe" aria-hidden="true">
+        <canvas width="1040" height="1040"></canvas>
+        <p class="globe-label"><b>Montréal</b>Québec, Canada</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER FLOW -->
+  <section class="sec" id="flow" data-map="a">
+    <div class="wrap">
+      <div class="shead"><h2>A day in the systems</h2><p>A real order at Shoppers Drug Mart Specialty Health Network. Pick a route.</p></div>
+      <div class="routes" role="tablist" aria-label="Order routes">
+        <button role="tab" class="chip is-on" aria-selected="true">Distributor order</button>
+        <button role="tab" class="chip" aria-selected="false">Patient-supply order</button>
+        <button role="tab" class="chip" aria-selected="false">Email, fax or phone order</button>
+      </div>
+      <div class="map">
+        <svg class="edges" aria-hidden="true"></svg>
+        <div class="node" data-id="edi"><i></i><b>Web EDI portal</b><small>InterTrade, SPS Commerce</small></div>
+        <div class="node" data-id="inb"><i></i><b>Email, fax, phone</b><small>Calls in Genesys</small></div>
+        <div class="node" data-id="sap"><i></i><b>SAP</b><small>Order entry</small></div>
+        <div class="node" data-id="sf"><i></i><b>Salesforce</b><small>Patient-supply requests</small></div>
+        <div class="node" data-id="cm"><i></i><b>Case manager</b><small>Updates the patient</small></div>
+        <div class="token" aria-hidden="true"></div>
+      </div>
+      <p class="caption" aria-live="polite"></p>
+      <p class="fine">30 to 50 orders a day pass through these routes. I keep a daily log of them, by type, channel, system and error, to find what can be improved.</p>
+    </div>
+  </section>
+
+  <!-- NOVA STREET -->
+  <section class="sec" id="nova-street">
+    <div class="wrap">
+      <div class="shead"><h2>Nova Street</h2><p>Co-founder, partnerships and communications. Since 2024.</p></div>
+      <div class="frame-media ns-hero">
+        <video data-src="media/ns-2026.mp4" poster="media/ns-2026-poster.webp" muted loop playsinline preload="none" data-autoplay aria-label="Nova Street 2026 tournament promo"></video>
+      </div>
+      <div class="ns-intro">
+        <p class="lead">A Montréal street-soccer platform built around a tournament between neighbourhoods, with a clothing line and a culture side around it.</p>
+        <p class="muted">My lane is partnerships. I handle sponsor and institutional relations and media partners, and I write the documents behind them: sponsorship decks, invitations, press material and reports, in French and English. I also built and run the website.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Editions delivered</dt><dd>2025 and 2026</dd></div>
+        <div><dt>Format</dt><dd>8 neighbourhood teams</dd></div>
+        <div><dt>Partners, 2026</dt><dd>6</dd></div>
+        <div><dt>Collection</dt><dd>First jerseys, 2025</dd></div>
+      </dl>
+
+      <h3 class="sub">Two editions, two champions</h3>
+      <div class="winners">
+        <figure>
+          <div class="frame-media"><img src="media/ns-laval-2025.webp" alt="Laval players in purple jerseys lifting the trophy" loading="lazy" width="1406" height="1800"></div>
+          <figcaption>Laval, champions of the first edition, 2025.</figcaption>
+        </figure>
+        <figure>
+          <div class="frame-media"><img src="media/ns-sauve-2026.webp" alt="Sauvé players in white celebrating as the trophy is raised" loading="lazy" width="1200" height="1800"></div>
+          <figcaption>Sauvé, champions of the second edition, 2026.</figcaption>
+        </figure>
+      </div>
+      <div class="strip-photos">
+        <div class="frame-media"><img src="media/ns-fans.webp" alt="Fans cheering in the stands" loading="lazy"></div>
+        <div class="frame-media"><img src="media/ns-medals.webp" alt="Nova Street 2026 medals on a table" loading="lazy"></div>
+        <div class="frame-media"><img src="media/ns-crowd.webp" alt="Crowd in the stands of Centre Pierre-Charbonneau" loading="lazy"></div>
+        <div class="frame-media"><img src="media/ns-longueuil.webp" alt="Players in yellow jerseys on the court" loading="lazy"></div>
+      </div>
+
+      <h3 class="sub">The first collection</h3>
+      <p class="muted" style="max-width:60ch">Our first jerseys, launched in 2025 with a video shoot and sold on our online shop.</p>
+      <div class="collection" style="margin-top:var(--s-m)">
+        <div class="frame-media"><video data-src="media/collection-1.mp4" poster="media/collection-1-poster.webp" muted loop playsinline preload="none" data-autoplay aria-label="Players wearing the Nova Street jerseys"></video></div>
+        <div class="frame-media"><video data-src="media/collection-2.mp4" poster="media/collection-2-poster.webp" muted loop playsinline preload="none" data-autoplay aria-label="Collection video shoot on a city field"></video></div>
+      </div>
+      <div class="actions" style="margin-top:var(--s-m)">
+        <a class="btn ghost" href="https://novastreet.ca" target="_blank" rel="noopener">novastreet.ca</a>
+        <a class="btn ghost" href="https://www.linkedin.com/company/nova-street/" target="_blank" rel="noopener">Nova Street on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="shead"><h2>Work</h2><p>Projects with real data and real users.</p></div>
+
+      <article class="case">
+        <div>
+          <h3>U SPORTS coaches database</h3>
+          <p class="role org"><img class="jlogo" src="media/logos/usports.webp" width="40" height="40" alt="U SPORTS logo" loading="lazy"><span>Communications intern, U SPORTS, January to April 2025</span></p>
+          <p>I compiled the coaching history of Canadian university sport into one table, then built a small bilingual site to search it by university, sport and gender. A PHP loader refreshes the database from a CSV file, so staff can update it without touching code.</p>
+          <div class="stats">
+            <div><b>726</b><span>coaching records</span></div>
+            <div><b>18</b><span>universities</span></div>
+            <div><b>13</b><span>sports</span></div>
+          </div>
+          <div class="tags"><span>MySQL</span><span>PHP</span><span>HTML, CSS, JavaScript</span><span>Excel</span><span>XAMPP</span></div>
+        </div>
+        <div>
+          <div id="usdemo" class="usdemo" aria-label="Live replay of the app"></div>
+          <p class="dnote" style="margin-top:10px">A live replay of the real app, drawn in HTML. Use the steps to jump. <button type="button" class="linkbtn" data-shots>See the screenshots</button></p>
+          <div class="shots" hidden>
+          <button class="shot wide" data-src="media/us-2-bishops.webp" data-cap="Search filtered on Bishop's University"><div class="frame-media"><img src="media/us-2-bishops.webp" alt="Coaches database filtered on Bishop's University" loading="lazy"></div></button>
+          <button class="shot" data-src="media/us-3-fr.webp" data-cap="French version, Bishop's football"><div class="frame-media"><img src="media/us-3-fr.webp" alt="French version of the database" loading="lazy"></div></button>
+          <button class="shot" data-src="media/us-4-loader.webp" data-cap="The CSV loader after a successful update"><div class="frame-media"><img src="media/us-4-loader.webp" alt="CSV upload page showing a successful update" loading="lazy"></div>
+        </div></button>
+        </div>
+              <div class="dash dash-story case-wide" data-dash="usports" data-src="media/data/usports.json">
+          <div class="story">
+            <p class="kicker">From the database I built, 1945 to 2025</p>
+            <p class="shead-l">Half of all coaching tenures last three seasons or less. A few last decades.</p>
+            <p class="lede">The 726 records I compiled cover 18 universities and 13 sports. Filter them to see how long coaches stay, and who stayed longest.</p>
+          </div>
+          <div class="dctl">
+            <label>Sport <select data-f="sport" aria-label="Sport"></select></label>
+            <label class="grow">University <select data-f="uni" aria-label="University"></select></label>
+            <label>Program <select data-f="g" aria-label="Program"></select></label>
+          </div>
+          <div class="dkpi">
+            <div><b data-k="u-n">–</b><span>coaching records</span></div>
+            <div><b data-k="u-c">–</b><span>coaches</span></div>
+            <div><b data-k="u-med">–</b><span>median tenure</span></div>
+            <div><b data-k="u-cur">–</b><span>still in place in 2025</span></div>
+          </div>
+          <div class="dgrid">
+            <section class="dpanel">
+              <header><h4>How long coaches stay</h4></header>
+              <p class="dnote" data-k="u-note"></p>
+              <div class="bars" data-c="u-len"><p class="dload muted">Loading the data…</p></div>
+            </section>
+            <section class="dpanel">
+              <header><h4>Longest tenures</h4></header>
+              <p class="dnote">Seasons with the same program.</p>
+              <div class="bars" data-c="u-top"></div>
+            </section>
+            <section class="dpanel wide">
+              <header><h4>Records by sport</h4></header>
+              <p class="dnote">Select a sport to filter the whole dashboard.</p>
+              <div class="bars" data-c="u-sport"></div>
+            </section>
+          </div>
+          <p class="dsrc">Data: the U SPORTS coaches database I compiled from university athletics records during my internship, January to April 2025. "Still in place" means listed as current when the data was collected. Six records without clear dates are left out of the tenure figures.</p>
+        </div>
+      </article>
+
+      <article class="case case-dash">
+        <div class="case-head">
+          <div>
+            <h3>Aircraft occurrence analysis</h3>
+            <p class="role">Team project in Tableau, data analytics course, Bishop's University</p>
+          </div>
+          <p>My teammates and I built this as a Tableau story on the Transportation Safety Board of Canada's public occurrence database, joining the occurrence, aircraft and injury tables into one model. Below is the same analysis rebuilt for the web from that project's data, so you can change the years and dig in yourself.</p>
+        </div>
+        <div class="dash" data-dash="aircraft" data-src="media/data/aircraft.json">
+          <div class="dctl">
+            <label>From <select data-a="from" aria-label="First year"></select></label>
+            <label>To <select data-a="to" aria-label="Last year"></select></label>
+            <div class="segs" data-a="preset" role="group" aria-label="Quick ranges">
+              <button type="button" data-v="1976-2024">All years</button><button type="button" data-v="2000-2024">Since 2000</button><button type="button" data-v="2015-2024">Last 10 years</button>
+            </div>
+          </div>
+          <div class="dkpi">
+            <div><b data-k="occ">–</b><span>occurrences, <em data-k="rng"></em></span></div>
+            <div><b data-k="fat">–</b><span>deaths recorded</span></div>
+            <div><b data-k="peak">–</b><span>busiest year</span></div>
+          </div>
+          <div class="dgrid">
+            <section class="dpanel wide">
+              <header><h4>Occurrences by year</h4><div class="legend" data-k="lineleg"></div></header>
+              <div class="chart" data-c="year"><p class="dload muted">Loading the data…</p></div>
+            </section>
+            <section class="dpanel">
+              <header><h4>Most common reasons</h4>
+                <div class="segs" data-a="metric" role="group" aria-label="Measure"><button type="button" data-v="n" aria-pressed="true">Count</button><button type="button" data-v="f" aria-pressed="false">Deaths</button></div></header>
+              <p class="dnote">Pick a reason to plot it by year. <button type="button" class="linkbtn" data-a="clear" hidden>Clear</button></p>
+              <div class="bars" data-c="types"></div>
+            </section>
+            <section class="dpanel">
+              <header><h4>Top 10 aircraft models</h4>
+                <div class="segs" data-a="model" role="group" aria-label="Measure"><button type="button" data-v="n" aria-pressed="true">Occurrences</button><button type="button" data-v="f" aria-pressed="false">Fatality rate</button></div></header>
+              <p class="dnote" data-k="modnote"></p>
+              <div class="bars" data-c="models"></div>
+            </section>
+            <section class="dpanel wide">
+              <header><h4>Boeing and Airbus, from 1987</h4><div class="legend" data-k="ba"></div></header>
+              <p class="dnote">1987 is when Airbus aircraft started flying in large numbers in North America. Raw counts: Boeing has more aircraft in service here, so this compares volume, not safety.</p>
+              <div class="chart" data-c="ba"></div>
+            </section>
+          </div>
+          <p class="dsrc">Source: Transportation Safety Board of Canada, Aviation Safety Information System, the extract used in the original project (1976 to 2024). Duplicate aircraft records removed, so counts can differ slightly from the Tableau version.</p>
+        </div>
+      </article>
+
+      <article class="case case-dash">
+        <div class="case-head">
+          <div>
+            <h3>Africa at the World Cup, 1934 to 2026</h3>
+            <p class="role">Personal project, web dashboard from openfootball data (public domain)</p>
+          </div>
+          <p>The 2026 World Cup was played in Canada, the United States and Mexico, with ten African teams, Côte d'Ivoire among them. I used every World Cup result since 1930 to show how far African football has come, and how fast.</p>
+        </div>
+        <div class="dash dash-story" data-dash="worldcup" data-src="media/data/worldcup.json">
+          <div class="story">
+            <p class="kicker">FIFA World Cup, every match since 1930</p>
+            <p class="shead-l">One African team in 1934. Ten in 2026.</p>
+            <p class="lede">It took 56 years for an African side to reach a quarter-final, and 88 to reach a semi-final. Each square below is one African team at one World Cup, coloured by how far it went.</p>
+          </div>
+          <div class="dkpi">
+            <div><b data-k="apps">–</b><span>African team appearances</span></div>
+            <div><b data-k="afm">–</b><span>matches played</span></div>
+            <div><b data-k="wins">–</b><span>matches won</span></div>
+            <div><b>Semi-final</b><span>best result, Morocco 2022</span></div>
+          </div>
+          <div class="dgrid">
+            <section class="dpanel wide">
+              <header><h4>The road</h4>
+                <div class="legend stl"><span class="k s1">Group</span><span class="k s2">Last 32</span><span class="k s3">Last 16</span><span class="k s4">Quarter-final</span><span class="k s5">Semi-final</span></div></header>
+              <p class="dnote">Select a year to see its African teams and their results.</p>
+              <div class="chart" data-c="road"><p class="dload muted">Loading the data…</p></div>
+            </section>
+            <section class="dpanel">
+              <header><h4 data-k="edt">2026</h4></header>
+              <div class="edlist" data-c="ed"></div>
+            </section>
+            <section class="dpanel">
+              <header><h4>Against the rest of the world</h4><div class="legend"><span class="k w">Won</span><span class="k d">Drawn</span><span class="k l">Lost</span></div></header>
+              <p class="dnote" data-k="wdlnote"></p>
+              <div class="chart" data-c="wdl"></div>
+            </section>
+            <section class="dpanel wide">
+              <header><h4>One team, every World Cup</h4><label class="inl">Team <select data-f="team" aria-label="Team"></select></label></header>
+              <p class="dnote" data-k="tsum"></p>
+              <div class="strip-y" data-lenis-prevent data-c="strip"></div>
+              <ul class="tmatches" data-lenis-prevent data-c="tmatches"></ul>
+            </section>
+          </div>
+          <p class="dsrc">Data: openfootball World Cup results, 1930 to 2026, released into the public domain (CC0). Analysis and charts are mine. Penalty shootouts count as draws, as in FIFA records. Zaire (1974) is shown as DR Congo.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3>Business Physics AI Lab</h3>
+          <p class="role org"><img class="jlogo" src="media/logos/bp.webp" width="40" height="40" alt="Business Physics AI Lab logo" loading="lazy"><span>Consultative board member, AI Models and Tools, since 2025</span></p>
+          <p>Advisory seat at a Montréal lab working on AI, business strategy and governance. I contributed to two of its articles. My point in both: start from the business problem, then pick the technology.</p>
+        </div>
+        <div>
+          <ul class="sheets" style="columns:1">
+            <li><a class="textlink" href="https://zenodo.org/records/23123642" target="_blank" rel="noopener">Rethinking Business Education for 2030</a>, 2026</li>
+            <li>Ten Problems with AI Prompts, problem 5: when AI slowly becomes the decision maker, 2026</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="sec" id="experience">
+    <div class="wrap">
+      <div class="shead"><h2>Experience</h2><p>Full details on <a class="textlink" href="https://www.linkedin.com/in/aboubakar-samake" target="_blank" rel="noopener">LinkedIn</a>.</p></div>
+
+      <article class="job">
+        <time>Oct 2025 to now</time>
+        <h3>Bilingual Distribution Customer Service Representative</h3>
+        <p class="org"><img class="jlogo" src="media/logos/shn.webp" width="40" height="40" alt="Specialty Health Network logo" loading="lazy"><span>Shoppers Drug Mart Specialty Health Network, remote</span></p>
+        <ul>
+          <li>Handle inbound EDI orders from partner distributors: review each order in the Web EDI portal, create it in SAP, then confirm it in the portal.</li>
+          <li>Process 30 to 50 pharmacy and hospital orders a day by email, fax and phone, and patient-supply orders in Salesforce.</li>
+          <li>Work with the Finance and Warehouse teams to resolve order discrepancies, and train customers on the ordering portal.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <time>Nov 2024 to now</time>
+        <h3>Co-founder, Partnerships and Communications</h3>
+        <p class="org"><img class="jlogo" src="media/logos/ns.webp" width="40" height="40" alt="Nova Street logo" loading="lazy"><span>Nova Street</span></p>
+        <ul>
+          <li>Two editions delivered, a first jersey collection, a website and online shop, six partners in 2026.</li>
+          <li>Supervised a vocational-diploma intern for 175 hours who built Webflow sites for Nova Street and a client agency.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <time>Jun to Sep 2025</time>
+        <h3>Festival and Outreach Coordinator</h3>
+        <p class="org"><img class="jlogo" src="media/logos/town.webp" width="40" height="40" alt="Townshippers' Association logo" loading="lazy"><span>Townshippers' Association</span></p>
+        <ul><li>Outreach to artists, artisans and vendors in English and French, supplier quotes, and an Excel database of participants.</li></ul>
+      </article>
+      <article class="job">
+        <time>Jan to Apr 2025</time>
+        <h3>Communications Intern</h3>
+        <p class="org"><img class="jlogo" src="media/logos/usports.webp" width="40" height="40" alt="U SPORTS logo" loading="lazy"><span>U SPORTS</span></p>
+        <ul><li>Built the coaches database above, and ran the national Top 10 rankings and live content on Instagram and X, reaching 20,000+ users a week.</li></ul>
+      </article>
+      <article class="job">
+        <time>May to Aug 2024</time>
+        <h3>Customer Service and Digital Marketing Intern</h3>
+        <p class="org"><img class="jlogo" src="media/logos/stp.webp" width="40" height="40" alt="STP logo" loading="lazy"><span>STP Rotomachinery</span></p>
+        <ul>
+          <li>Quotes and purchase orders in Sage X3.</li>
+          <li>Analyzed 2,000+ client records with Nectari BI and Excel, and built a bilingual HubSpot dashboard that lifted engagement by 20%.</li>
+        </ul>
+      </article>
+
+      <details class="more">
+        <summary>Earlier experience</summary>
+        <article class="job" style="margin-top:var(--s-m)">
+          <time>Apr to Jun 2024</time>
+          <h3>Market Research Intern</h3>
+          <p class="org"><img class="jlogo" src="media/logos/novom.webp" width="40" height="40" alt="Novom Interactive logo" loading="lazy"><span>Novom Interactive</span></p>
+          <ul>
+            <li>Selected as one of 8 students out of 40 applicants.</li>
+            <li>Analyzed competitors with SEO tools, ran surveys and interviews, and estimated market size to support recommendations.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <time>2024 to 2025</time>
+          <h3>Marketing and Communications Manager</h3>
+          <p class="org"><img class="jlogo" src="media/logos/bishops.webp" width="40" height="40" alt="Bishop's University logo" loading="lazy"><span>Bishop's University, Simply Noir Symposium</span></p>
+          <ul>
+            <li>Ran marketing and communications for the first Black symposium at Bishop's, with 100+ attendees.</li>
+            <li>Lead organizer of the Black Professionals Networking Night, which connected 120+ students and professionals.</li>
+            <li>Peer mentor at the Bishop's Career Bootcamp for 25+ students: CVs, LinkedIn profiles and networking.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <time>2023</time>
+          <h3>Digital Entrepreneur</h3>
+          <p class="org"><span class="jlogo mono" aria-hidden="true">Z</span><span>Zephyre, Shopify brand</span></p>
+          <ul><li>Launched and ran an online store: product pages, suppliers, orders and ads, with a 25% gain in ad performance using GA4 and Meta Ads.</li></ul>
+        </article>
+        <article class="job">
+          <time>2023</time>
+          <h3>French Teacher's Assistant</h3>
+          <p class="org"><img class="jlogo" src="media/logos/bishops.webp" width="40" height="40" alt="Bishop's University logo" loading="lazy"><span>Bishop's University</span></p>
+          <ul><li>Corrected assignments and exams and gave students feedback on their French.</li></ul>
+        </article>
+        <article class="job">
+          <time>2020 to 2022</time>
+          <h3>Assistant Manager</h3>
+          <p class="org"><span class="jlogo mono" aria-hidden="true">BI</span><span>Marché Bel-Ivoire, family business</span></p>
+          <ul><li>Helped run an African grocery market: customers, product trends, daily operations and the point of sale. Built the store's website.</li></ul>
+        </article>
+      </details>
+    </div>
+  </section>
+
+  <!-- BUILT -->
+  <section class="sec" id="built">
+    <div class="wrap">
+      <div class="shead"><h2>Built</h2><p>Earlier sites and shops. Select one to scroll through it.</p></div>
+      <div class="gal">
+        <button class="shot" data-src="media/shop-1.webp" data-cap="Zephyre, Shopify brand store, 2023"><div class="frame-media"><img src="media/shop-1.webp" alt="Zephyre Shopify store" loading="lazy"></div><span>Zephyre, Shopify store</span></button>
+        <button class="shot" data-src="media/site-class-1.webp" data-cap="Web Design course, Bishop's University: HTML, CSS, JavaScript and PHP"><div class="frame-media"><img src="media/site-class-1.webp" alt="Web design course project" loading="lazy"></div><span>Web Design course, Bishop's</span></button>
+        <button class="shot" data-src="media/site-first-1.webp" data-cap="First website, Champlain College. Voted best final project of the class."><div class="frame-media"><img src="media/site-first-1.webp" alt="First website" loading="lazy"></div><span>First website, Champlain</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="shead"><h2>About</h2><p>Montréal, English and French.</p></div>
+      <div class="about">
+        <div class="frame-media"><img src="media/me-profile.webp" alt="Aboubakar Samake in profile, at the Nova Street tournament" loading="lazy" width="1404" height="1800"></div>
+        <div>
+          <p class="lead">I'm a bilingual IT graduate from Bishop's University. I like understanding how work really gets done, then finding the right tool to make it simpler.</p>
+          <p class="muted" style="margin-top:var(--s-s)">That started at our family market in Longueuil, and it hasn't stopped since: orders and systems at work, sponsors and documents at Nova Street, people at the community centre where I've volunteered for nine years.</p>
+          <div class="cols" style="margin-top:var(--s-l);grid-template-columns:1fr">
+            <div>
+              <h3>Education</h3>
+              <p class="edu"><img class="jlogo" src="media/logos/bishops.webp" width="40" height="40" alt="Bishop's University logo" loading="lazy"><span><b>Bishop's University</b>, BA in Information Technology, minor in Sports Studies, Co-op program (noted on the diploma). Academic Honor Roll, Florence May Foreman Scholarship, Bishop's University Scholarship. First place in the Marketing Management semester project. Top 3 of the class in the Mimic Pro digital marketing simulation (BMK354 Digital Marketing), managing budgets and campaigns under time pressure.</span></p>
+              <p class="edu"><img class="jlogo" src="media/logos/champlain.webp" width="40" height="40" alt="Champlain College logo" loading="lazy"><span><b>Champlain College Saint-Lambert</b>, CEGEP diploma in Computer Science. Best website of the Web Creation class, best business idea in Fundamentals of Business.</span></p>
+            </div>
+            <div>
+              <h3>Community</h3>
+              <p>Volunteer at the Centre Communautaire Musulman de Longueuil, 5,000+ hours since 2016. Co-founder of <a class="textlink" href="https://sites.google.com/view/ubishopspulse/home" target="_blank" rel="noopener">PULSE</a>, Bishop's Black Student Association, whose website I built. Soccer trainer and school coach.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-hidden="true"></div>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="big">A role, a partnership or a project in mind? Let's talk.</p>
+      <div class="actions">
+        <a class="btn solid" href="services.html#book">Book a first conversation</a>
+        <a class="btn ghost" href="mailto:aboubakar11@live.fr">aboubakar11@live.fr</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/aboubakar-samake" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>Aboubakar Samake, Montréal</span><a href="privacy.html">Privacy</a></div></footer>
+<div class="sticky-cta"><a class="btn solid" href="services.html#book">Book a first conversation</a></div>
+
+<dialog id="lb" aria-label="Project preview">
+  <button class="lb-x">Close</button>
+  <p class="lb-cap"></p>
+  <div class="lb-scroll" data-lenis-prevent><img alt=""></div>
+</dialog>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="vendor/cobe.min.js"></script>
+<script src="site.js"></script>
+<script src="dash.js"></script>
+<script src="vendor/step-window.js"></script>
+<script src="usdemo.js"></script>
+</body>
+</html>

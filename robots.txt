@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abousmk.github.io/My-Online-Resume/sitemap.xml
