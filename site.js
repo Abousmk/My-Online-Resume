@@ -38,7 +38,7 @@
 
   /* globe: Canada, then Québec, then Montréal */
   const gbox = $('#globe');
-  if (gbox && typeof createGlobe !== 'undefined') {
+  if (gbox && typeof createGlobe !== 'undefined') try {
     const canvas = $('canvas', gbox);
     const MTL = [45.5017, -73.5673];
     const toPhi = lon => (-lon * Math.PI) / 180 - Math.PI / 2;
@@ -64,7 +64,7 @@
         .from('.globe-label', { autoAlpha: 0, y: 10, duration: .8 }, '-=.6');
     } else land();
     new IntersectionObserver(([e]) => { globe.toggle && globe.toggle(e.isIntersecting); }).observe(gbox);
-  }
+  } catch (err) { /* no WebGL: skip the globe, keep the rest of the page working */ }
 
   /* flow maps */
   const MAPS = {
